@@ -1,0 +1,5 @@
+2026-03-14 09:48:33 | INFO     | trading_bot | Logging initialised. Log file: logs/trading_bot_20260314_094833.log
+2026-03-14 09:48:33 | DEBUG    | trading_bot.client | BinanceFuturesClient initialised. Base URL: https://testnet.binancefuture.com
+2026-03-14 09:48:33 | DEBUG    | trading_bot.client | ➜ GET https://testnet.binancefuture.com/fapi/v2/account  params={'timestamp': 1773461913984}
+2026-03-14 09:48:34 | DEBUG    | trading_bot.client | ◀ HTTP 401  body={"code":-2015,"msg":"Invalid API-key, IP, or permissions for action"}
+2026-03-14 09:48:34 | ERROR    | trading_bot.client | Binance API error: code=-2015 msg=Invalid API-key, IP, or permissions for action

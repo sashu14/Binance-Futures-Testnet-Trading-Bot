@@ -1,0 +1,14 @@
+2026-03-14 09:58:16 | INFO     | trading_bot | Logging initialised. Log file: logs/trading_bot_20260314_095816.log
+2026-03-14 09:58:16 | DEBUG    | trading_bot.client | BinanceFuturesClient initialised. Base URL: https://testnet.binancefuture.com
+2026-03-14 09:58:16 | INFO     | trading_bot.orders | Submitting MARKET order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.001'}
+2026-03-14 09:58:16 | INFO     | trading_bot.client | Placing order: symbol=BTCUSDT side=BUY type=MARKET qty=0.001 price=N/A
+2026-03-14 09:58:16 | DEBUG    | trading_bot.client | ➜ POST https://testnet.binancefuture.com/fapi/v1/order  params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.001', 'timestamp': 1773462496290}
+2026-03-14 09:58:16 | DEBUG    | trading_bot.client | ◀ HTTP 400  body={"code":-4164,"msg":"Order's notional must be no smaller than 100 (unless you choose reduce only)."}
+2026-03-14 09:58:16 | ERROR    | trading_bot.client | Binance API error: code=-4164 msg=Order's notional must be no smaller than 100 (unless you choose reduce only).
+2026-03-14 09:58:16 | ERROR    | trading_bot.orders | API error placing MARKET order: Binance API Error [-4164]: Order's notional must be no smaller than 100 (unless you choose reduce only).
+2026-03-14 09:58:16 | INFO     | trading_bot.orders | Submitting LIMIT order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'LIMIT', 'quantity': '0.001', 'price': '60000.0', 'timeInForce': 'GTC'}
+2026-03-14 09:58:16 | INFO     | trading_bot.client | Placing order: symbol=BTCUSDT side=BUY type=LIMIT qty=0.001 price=60000.0
+2026-03-14 09:58:16 | DEBUG    | trading_bot.client | ➜ POST https://testnet.binancefuture.com/fapi/v1/order  params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'LIMIT', 'quantity': '0.001', 'price': '60000.0', 'timeInForce': 'GTC', 'timestamp': 1773462496465}
+2026-03-14 09:58:16 | DEBUG    | trading_bot.client | ◀ HTTP 400  body={"code":-4164,"msg":"Order's notional must be no smaller than 100 (unless you choose reduce only)."}
+2026-03-14 09:58:16 | ERROR    | trading_bot.client | Binance API error: code=-4164 msg=Order's notional must be no smaller than 100 (unless you choose reduce only).
+2026-03-14 09:58:16 | ERROR    | trading_bot.orders | API error placing LIMIT order: Binance API Error [-4164]: Order's notional must be no smaller than 100 (unless you choose reduce only).

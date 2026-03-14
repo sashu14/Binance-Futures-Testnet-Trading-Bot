@@ -1,0 +1,9 @@
+2026-03-14 09:58:09 | INFO     | trading_bot | Logging initialised. Log file: logs/trading_bot_20260314_095809.log
+2026-03-14 09:58:09 | DEBUG    | trading_bot.client | BinanceFuturesClient initialised. Base URL: https://testnet.binancefuture.com
+2026-03-14 09:58:09 | DEBUG    | trading_bot.client | ➜ GET https://testnet.binancefuture.com/fapi/v1/ping  params={}
+2026-03-14 09:58:09 | DEBUG    | trading_bot.client | ◀ HTTP 200  body={}
+2026-03-14 09:58:09 | INFO     | trading_bot.client | Server ping successful.
+2026-03-14 09:58:09 | INFO     | trading_bot | Logging initialised. Log file: logs/trading_bot_20260314_095809.log
+2026-03-14 09:58:09 | DEBUG    | trading_bot.client | BinanceFuturesClient initialised. Base URL: https://testnet.binancefuture.com
+2026-03-14 09:58:09 | DEBUG    | trading_bot.client | ➜ GET https://testnet.binancefuture.com/fapi/v2/account  params={'timestamp': 1773462489635}
+2026-03-14 09:58:09 | DEBUG    | trading_bot.client | ◀ HTTP 200  body={"feeTier":0,"canTrade":true,"canDeposit":true,"canWithdraw":true,"feeBurn":true,"tradeGroupId":-1,"updateTime":0,"multiAssetsMargin":false,"totalInitialMargin":"0.00000000","totalMaintMargin":"0.00000000","totalWalletBalance":"5000.00000000","totalUnrealizedProfit":"0.00000000","totalMarginBalance":"5000.00000000","totalPositionInitialMargin":"0.00000000","totalOpenOrderInitialMargin":"0.00000000","totalCrossWalletBalance":"5000.00000000","totalCrossUnPnl":"0.00000000","availableBalance":"5000.

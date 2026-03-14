@@ -1,0 +1,5 @@
+2026-03-14 09:47:25 | INFO     | trading_bot | Logging initialised. Log file: logs/trading_bot_20260314_094725.log
+2026-03-14 09:47:25 | DEBUG    | trading_bot.client | BinanceFuturesClient initialised. Base URL: https://testnet.binancefuture.com
+2026-03-14 09:47:25 | DEBUG    | trading_bot.client | ➜ GET https://testnet.binancefuture.com/fapi/v1/ping  params={}
+2026-03-14 09:47:26 | DEBUG    | trading_bot.client | ◀ HTTP 200  body={}
+2026-03-14 09:47:26 | INFO     | trading_bot.client | Server ping successful.
